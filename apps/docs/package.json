@@ -24,6 +24,6 @@
 	},
 	"devDependencies": {
 		"puppeteer": "^25.19.0",
-		"wrangler": "^4.169.1"
+		"wrangler": "^4.170.0"
 	}
 }
