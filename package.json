@@ -63,6 +63,7 @@
 		"workerd@1.20260730.1": true
 	},
 	"dependencies": {
+		"astro": "^7.5.0",
 		"size-limit": "^14.3.0"
 	}
 }
