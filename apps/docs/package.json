@@ -23,7 +23,7 @@
 		"svelte": "^5.60.2"
 	},
 	"devDependencies": {
-		"puppeteer": "^25.19.0",
-		"wrangler": "^4.171.0"
+		"puppeteer": "^26.0.0",
+		"wrangler": "^4.172.0"
 	}
 }
