@@ -1,4 +1,8 @@
 {
 	"extends": "astro/tsconfigs/base",
-	"include": ["worker-configuration.d.ts", "site/**/*"]
+	"include": [
+		"worker-configuration.d.ts",
+		"site/**/*",
+		"./.cloudflare/types/index.d.ts"
+	]
 }

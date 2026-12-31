@@ -9,12 +9,13 @@
 		"start": "astro preview",
 		"compute-clips": "node scripts/compute-clip-regions.js",
 		"screenshots": "node scripts/generate-screenshots.js",
-		"generate-types": "wrangler types"
+		"generate-types": "wrangler types",
+		"deploy": "cf deploy"
 	},
 	"dependencies": {
 		"@anephenix/ui": "*",
 		"@anephenix/ui-svelte": "*",
-		"@astrojs/cloudflare": "^14.4.10",
+		"@astrojs/cloudflare": "^15.0.1",
 		"@astrojs/react": "^7.1.9",
 		"@astrojs/svelte": "^9.1.6",
 		"astro": "^7.4.14",
@@ -23,6 +24,8 @@
 		"svelte": "^5.63.0"
 	},
 	"devDependencies": {
+		"@cloudflare/vite-plugin": "^2.0.0",
+		"cf": "^1.4.0",
 		"puppeteer": "^26.2.0",
 		"wrangler": "^4.172.0"
 	}
